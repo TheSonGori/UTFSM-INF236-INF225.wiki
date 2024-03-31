@@ -13,6 +13,18 @@
 </table>
 
 ## Solución (Amarillo)
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <img width="350" src="https://github.com/TheSonGori/UTFSM-INF236-INF225/assets/93296455/39fc5226-ec8c-4720-917a-64081ae09db3" raw=true">
+    </td>
+    <td align="center">
+      <img width="350" src="https://github.com/TheSonGori/UTFSM-INF236-INF225/assets/93296455/214b1fae-8275-489d-9df3-9dd1f9e1f06d" raw=true">
+    </td>
+  </tr>
+</table>
+
 ## Esfuerzo (Azul)
 
 # Discusión de dos Alphas
