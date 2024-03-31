@@ -47,7 +47,7 @@ Como equipo reconocemos la importancia de dos alfas clave: **Requisitos** y **Si
 ## α Requisitos
 **Estado Actual:** Demostrable.
 
-El sistema tiene algunas funcionalidades implementadas pero carece de estándares de codificación y prácticas de pruebas formales.
+El sistema tiene algunas funcionalidades implementadas pero carece de justificación clara, conflictos abordados, escenarios de uso clave explicados y comprensión del impacto.
 
 Medidas para Alcanzar el Siguiente Estado:
 
