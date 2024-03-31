@@ -2,7 +2,7 @@
 ## Cliente (Verde)
 
 <p align="center">
-<img width="1000" src="https://media.discordapp.net/attachments/1162564516169646160/1224118907502067854/Opportunity.png?ex=661c5492&is=6609df92&hm=c4b96ed50741c53ad1fd444731ac0453f0dd7b0e78367dd69f6f213405631dfd&=&format=webp&quality=lossless&width=332&height=468 raw=true">
+<img width="1000" ![Opportunity](https://github.com/TheSonGori/UTFSM-INF236-INF225/assets/93296455/1019e478-b3ae-4970-9029-3f86f966d6a0) raw=true">
 </p>
 
 ## Solución (Amarillo)
