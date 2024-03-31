@@ -1,7 +1,7 @@
 # Autoevaluación del estado del proyecto basado en SEMAT
 ## Cliente (Verde)
 
-<table>
+<table align="center">
   <tr>
     <td align="center">
       <img width="350" src="https://github.com/TheSonGori/UTFSM-INF236-INF225/assets/93296455/13f17446-1d12-46c8-9d2b-3f67693dc087" raw=true">
