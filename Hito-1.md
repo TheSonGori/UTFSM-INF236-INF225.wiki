@@ -12,6 +12,16 @@
       <img width="350" src="https://github.com/TheSonGori/UTFSM-INF236-INF225/assets/93296455/6bc5e074-b0dc-4b0d-b32a-892485a92fb7" raw=true">
     </td>
   </tr>
+  <tr>
+   <td align="center">
+      <H3>Oportunidad</H3>
+      <p>Valor Establecido: Hemos definido claramente el objetivo, además del éxito de nuestro proyecto, reconociendo la necesidad de sistemas de reservas digitalizados para entidades de salud que actualmente carecen de ellos.</p>
+   </td>
+   <td align="center">
+      <H3>Stakeholders</H3>
+      <p>Representado: Nosotros como estudiantes, nuestro profesor y nuestro cliente ficticio estamos involucrados como partes interesadas. Hemos hecho esfuerzos para comprender y gestionar sus expectativas mediante reuniones y la creación de historias de usuario.</p>
+   </td>
+  </tr>
 </table>
 
 ## ➼ Solución
@@ -24,6 +34,16 @@
     <td align="center">
       <img width="350" src="https://github.com/TheSonGori/UTFSM-INF236-INF225/assets/93296455/214b1fae-8275-489d-9df3-9dd1f9e1f06d" raw=true">
     </td>
+  </tr>
+  <tr>
+   <td align="center">
+      <H3>Requisitos</H3>
+      <p>Encerrado: Hemos derivado los requisitos de las problemáticas comunicadas por nuestro cliente ficticio. Aunque la claridad podría mejorarse, la retroalimentación de los ayudantes ha sido fundamental para su refinamiento continuo.</p>
+   </td>
+   <td align="center">
+      <H3>Software System</H3>
+      <p>Demostrable: El sistema se encuentra en una etapa avanzada, con algunos requisitos ya funcionando correctamente. Aunque no hemos establecido formalmente estándares de codificación, estamos realizando pruebas.</p>
+   </td>
   </tr>
 </table>
 
@@ -40,6 +60,20 @@
     <td align="center">
       <img width="350" src="https://github.com/TheSonGori/UTFSM-INF236-INF225/assets/93296455/88369079-efc7-4fea-a65e-da3e90fe1492" raw=true">
     </td>
+  </tr>
+  <tr>
+   <td align="center">
+      <H3>Equipo</H3>
+      <p>Formado: Nuestro equipo está compuesto por tres programadores full stack, incluyendo a uno de los integrantes como líder designado (Javiera Gutiérrez). Contamos con las habilidades técnicas necesarias y mantenemos una comunicación efectiva tanto digitalmente como en persona.</p>
+   </td>
+   <td align="center">
+      <H3>Trabajo</H3>
+      <p>Iniciado: Nuestro trabajo se planifica y se monitorea según las entregas además avances requeridos por la universidad. Nos dividimos las tareas basándonos en habilidades y preferencias, manejando flexiblemente los cambios y riesgos.</p>
+   </td>
+   <td align="center">
+      <H3>Modo de Trabajo</H3>
+      <p>Fundación Establecida: Aunque no seguimos una metodología de desarrollo formal, hemos establecido un proceso de trabajo colaborativo y flexible, adaptándonos según sea necesario para asegurar el progreso del proyecto.</p>
+   </td>
   </tr>
 </table>
 
