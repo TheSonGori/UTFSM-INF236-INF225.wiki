@@ -27,6 +27,20 @@
 
 ## ➼ Esfuerzo
 
+<table align="center">
+  <tr>
+    <td align="center">
+      <img width="350" src="https://github.com/TheSonGori/UTFSM-INF236-INF225/assets/93296455/cf436ab9-3919-4fe6-9cb4-d1cd285a662e" raw=true">
+    </td>
+    <td align="center">
+      <img width="350" src="https://github.com/TheSonGori/UTFSM-INF236-INF225/assets/93296455/7ce5f293-8e4e-43bd-b5d2-d770c4d9879c" raw=true">
+    </td>
+    <td align="center">
+      <img width="350" src="https://github.com/TheSonGori/UTFSM-INF236-INF225/assets/93296455/88369079-efc7-4fea-a65e-da3e90fe1492" raw=true">
+    </td>
+  </tr>
+</table>
+
 # Discusión de dos Alphas
 Como equipo reconocemos la importancia de dos alfas clave: **Requisitos** y **Sistema de Software**. Estos componentes son fundamentales para garantizar que el desarrollo del software satisfaga de manera precisa las necesidades del usuario y que el sistema resultante sea de alta calidad y, sobre todo, funcional.
 
