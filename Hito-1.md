@@ -1,4 +1,4 @@
-[Hito 1](Hito-1)
+[HITOS](HITOS)
 ***
 # Autoevaluación del estado del proyecto basado en SEMAT
 ## ➼ Cliente
@@ -121,4 +121,4 @@ Los riesgos ordenados por su nivel de exposición, de mayor a menor, son:
 Dado que *"Incumplimiento de los Requisitos"*, *"Vulnerabilidades de Seguridad"* y *"Retrasos en el Cronograma"* tienen la misma exposición alta, estos deben ser las principales prioridades de mitigación. Sin embargo, la naturaleza de los riesgos difiere: mientras que los dos primeros tienen un alto impacto directo en la calidad y seguridad del producto final, el tercero afecta principalmente el tiempo de entrega del proyecto. La "Falta de Compromiso del Equipo" tiene la menor exposición y, aunque es importante abordarla para mantener la moral y eficiencia del equipo, no representa un riesgo tan inmediato como los otros.
 
 ***
-[Hito 1](Hito-1)
+[HITOS](HITOS)
