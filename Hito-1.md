@@ -45,14 +45,18 @@
 Como equipo reconocemos la importancia de dos alfas clave: **Requisitos** y **Sistema de Software**. Estos componentes son fundamentales para garantizar que el desarrollo del software satisfaga de manera precisa las necesidades del usuario y que el sistema resultante sea de alta calidad y, sobre todo, funcional.
 
 ## α Requisitos
+**Estado Actual:** Demostrable.
 
+El sistema tiene algunas funcionalidades implementadas pero carece de estándares de codificación y prácticas de pruebas formales.
+
+Medidas para Alcanzar el Siguiente Estado:
 
 ## α Sistema de Software
 **Estado Actual:** Demostrable.
 
 El sistema tiene algunas funcionalidades implementadas pero carece de estándares de codificación y prácticas de pruebas formales.
 
-Medidas para Alcanzar el Siguiente Estado (Bien Formado):
+Medidas para Alcanzar el Siguiente Estado:
 1. **Estándares de Codificación:** Define y documenta estándares de codificación para tu equipo. Esto incluye normas sobre formatos de código, nomenclaturas y prácticas recomendadas. Herramientas como linters pueden ayudar a mantener estos estándares automáticamente.
 2. **Implementación de Pruebas:** Desarrolla un plan de pruebas que incluya pruebas unitarias, de integración y de aceptación. Usa herramientas y frameworks de pruebas automatizadas para incorporar las pruebas en tu ciclo de desarrollo continuo.
 3. **Revisión de Código:** Establece un proceso de revisión de código entre pares para asegurar la calidad y la coherencia del código. Esto no solo mejora la calidad del software sino que también fomenta el aprendizaje y la colaboración dentro del equipo.
