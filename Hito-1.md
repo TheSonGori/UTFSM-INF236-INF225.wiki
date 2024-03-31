@@ -1,13 +1,16 @@
 # Autoevaluación del estado del proyecto basado en SEMAT
 ## Cliente (Verde)
 
-<p align="center">
-<img width="350" src="https://github.com/TheSonGori/UTFSM-INF236-INF225/assets/93296455/13f17446-1d12-46c8-9d2b-3f67693dc087" raw=true">
-</p>
-
-<p align="center">
-<img width="350" src="https://github.com/TheSonGori/UTFSM-INF236-INF225/assets/93296455/6bc5e074-b0dc-4b0d-b32a-892485a92fb7" raw=true">
-</p>
+<table>
+  <tr>
+    <td align="center">
+      <img width="350" src="https://github.com/TheSonGori/UTFSM-INF236-INF225/assets/93296455/13f17446-1d12-46c8-9d2b-3f67693dc087" raw=true">
+    </td>
+    <td align="center">
+      <img width="350" src="https://github.com/TheSonGori/UTFSM-INF236-INF225/assets/93296455/6bc5e074-b0dc-4b0d-b32a-892485a92fb7" raw=true">
+    </td>
+  </tr>
+</table>
 
 ## Solución (Amarillo)
 ## Esfuerzo (Azul)
