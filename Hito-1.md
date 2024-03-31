@@ -1,4 +1,7 @@
 # Autoevaluación del estado del proyecto basado en SEMAT
+## Cliente (Verde)
+## Solución (Amarillo)
+## Esfuerzo (Azul)
 
 # Discusión de dos Alphas
 Como equipo reconocemos la importancia de dos alfas clave: **Requisitos** y **Sistema de Software**. Estos componentes son fundamentales para garantizar que el desarrollo del software satisfaga de manera precisa las necesidades del usuario y que el sistema resultante sea de alta calidad y, sobre todo, funcional.
