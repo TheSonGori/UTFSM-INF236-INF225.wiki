@@ -2,7 +2,7 @@
 ## Cliente (Verde)
 
 <p align="center">
-<img width="1000" src= "https://github.com/TheSonGori/UTFSM-INF236-INF225/assets/93296455/1019e478-b3ae-4970-9029-3f86f966d6a0" raw=true">
+<img width="350" src="![Opportunity](https://github.com/TheSonGori/UTFSM-INF236-INF225/assets/93296455/13f17446-1d12-46c8-9d2b-3f67693dc087)" raw=true">
 </p>
 
 ## Solución (Amarillo)
