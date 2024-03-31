@@ -1,1 +1,64 @@
-Welcome to the UTFSM-INF236-INF225 wiki!
+# Autoevaluación del estado del proyecto basado en SEMAT
+
+# Discusión de dos Alphas
+Como equipo reconocemos la importancia de dos alfas clave: **Requisitos** y **Sistema de Software**. Estos componentes son fundamentales para garantizar que el desarrollo del software satisfaga de manera precisa las necesidades del usuario y que el sistema resultante sea de alta calidad y, sobre todo, funcional.
+
+## α Requisitos
+
+
+## α Sistema de Software
+**Estado Actual:** Demostrable.
+
+El sistema tiene algunas funcionalidades implementadas pero carece de estándares de codificación y prácticas de pruebas formales.
+
+Medidas para Alcanzar el Siguiente Estado (Bien Formado):
+1. **Estándares de Codificación:** Define y documenta estándares de codificación para tu equipo. Esto incluye normas sobre formatos de código, nomenclaturas y prácticas recomendadas. Herramientas como linters pueden ayudar a mantener estos estándares automáticamente.
+2. **Implementación de Pruebas:** Desarrolla un plan de pruebas que incluya pruebas unitarias, de integración y de aceptación. Usa herramientas y frameworks de pruebas automatizadas para incorporar las pruebas en tu ciclo de desarrollo continuo.
+3. **Revisión de Código:** Establece un proceso de revisión de código entre pares para asegurar la calidad y la coherencia del código. Esto no solo mejora la calidad del software sino que también fomenta el aprendizaje y la colaboración dentro del equipo.
+4. **Arquitectura del Sistema:** Revisa y documenta la arquitectura actual del sistema, identificando áreas de mejora o refactoring para asegurar su escalabilidad, mantenibilidad y seguridad, especialmente dado el manejo de datos sensibles.
+
+# Riesgos Identificados
+1. **Incumplimiento de los Requisitos**
+    * **Objetivo Afectado:** Funcionalidad y aceptación del usuario final.
+    * **Impacto:** Alto.
+    * **Probabilidad de Ocurrencia:** Media.
+    * **Medidas de Mitigación:** Mejorar la comunicación con los stakeholders, incluir revisiones regulares de los requisitos y ajustes basados en la retroalimentación.
+    * **Estado del Riesgo:** Activo y mitigado.
+
+2. **Vulnerabilidades de Seguridad en el Software**
+    * **Objetivo Afectado:** Seguridad de los datos sensibles de los usuarios.
+    * **Impacto:** Alto.
+    * **Probabilidad de Ocurrencia:** Media.
+    * **Medidas de Mitigación:** Implementar revisiones de seguridad, pruebas de penetración y corregir vulnerabilidades de forma proactiva.
+    * **Estado del Riesgo:** Activo y mitigado.
+
+3. **Retrasos en el Cronograma**
+    * **Objetivo Afectado:** Tiempo de entrega del proyecto.
+    * **Impacto:** Medio.
+    * **Probabilidad de Ocurrencia:** Alta.
+    * **Medidas de Mitigación:** Mejorar la planificación del proyecto, incluir buffers de tiempo y realizar seguimientos frecuentes del progreso.
+    * **Estado del Riesgo:** Activo y mitigado.
+
+4. **Falta de Compromiso del Equipo**
+    * **Objetivo Afectado:** Calidad y avance del proyecto.
+    * **Impacto:** Medio.
+    * **Probabilidad de Ocurrencia:** Baja.
+    * **Medidas de Mitigación:** Fomentar la comunicación interna, establecer metas claras y reconocer los logros del equipo.
+    * **Estado del Riesgo:** Activo y mitigado.
+
+## Ordenamiento de Riesgos por Exposición
+Para ordenar los riesgos por su nivel de exposición, calculamos el producto de su impacto (alto = 3, medio = 2, bajo = 1) por la probabilidad de ocurrencia (alta = 3, media = 2, baja = 1). Esto nos da una medida cuantitativa para priorizar los riesgos.
+
+Vamos a calcular estos valores y ordenar los riesgos.
+
+Los riesgos ordenados por su nivel de exposición, de mayor a menor, son:
+
+1. **Incumplimiento de los Requisitos y Vulnerabilidades de Seguridad**
+     * **Exposición:** Alta (Impacto Alto, Probabilidad Media).
+2. **Retrasos en el Cronograma**
+     * **Exposición:** Alta (Impacto Medio, Probabilidad Alta).
+3. **Falta de Compromiso del Equipo**
+     * **Exposición:** Baja (Impacto Medio, Probabilidad Baja).
+
+
+Dado que "Incumplimiento de los Requisitos", "Vulnerabilidades de Seguridad" y "Retrasos en el Cronograma" tienen la misma exposición alta, estos deben ser las principales prioridades de mitigación. Sin embargo, la naturaleza de los riesgos difiere: mientras que los dos primeros tienen un alto impacto directo en la calidad y seguridad del producto final, el tercero afecta principalmente el tiempo de entrega del proyecto. La "Falta de Compromiso del Equipo" tiene la menor exposición y, aunque es importante abordarla para mantener la moral y eficiencia del equipo, no representa un riesgo tan inmediato como los otros.
