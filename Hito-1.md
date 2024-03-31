@@ -49,8 +49,6 @@ Medidas para Alcanzar el Siguiente Estado (Bien Formado):
 ## Ordenamiento de Riesgos por Exposición
 Para ordenar los riesgos por su nivel de exposición, calculamos el producto de su impacto (alto = 3, medio = 2, bajo = 1) por la probabilidad de ocurrencia (alta = 3, media = 2, baja = 1). Esto nos da una medida cuantitativa para priorizar los riesgos.
 
-Vamos a calcular estos valores y ordenar los riesgos.
-
 Los riesgos ordenados por su nivel de exposición, de mayor a menor, son:
 
 1. **Incumplimiento de los Requisitos y Vulnerabilidades de Seguridad**
