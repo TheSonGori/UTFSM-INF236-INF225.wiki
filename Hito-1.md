@@ -38,7 +38,7 @@
   <tr>
    <td align="center">
       <H3>Requisitos</H3>
-      <p>Encerrado: Hemos derivado los requisitos de las problemáticas comunicadas por nuestro cliente ficticio. Aunque la claridad podría mejorarse, la retroalimentación de los ayudantes ha sido fundamental para su refinamiento continuo.</p>
+      <p>Encerrado: Hemos derivado los requisitos de las problemáticas comunicadas por nuestro cliente ficticio. Aunque la claridad podría mejorarse, la retroalimentación de nuestro tutor Ignacio Muñoz ha sido fundamental para su refinamiento continuo.</p>
    </td>
    <td align="center">
       <H3>Software System</H3>
