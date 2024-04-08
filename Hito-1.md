@@ -120,7 +120,7 @@ Medidas para Alcanzar el Siguiente Estado:
 
 2. **Vulnerabilidades de Seguridad en el Software**
     * **Objetivo Afectado:** Seguridad de los datos sensibles de los usuarios.
-    * **Impacto:** Alto.
+    * **Impacto:** Bajo.
     * **Probabilidad de Ocurrencia:** Media.
     * **Medidas de Mitigación:** Implementar revisiones de seguridad, pruebas de penetración y corregir vulnerabilidades de forma proactiva.
     * **Estado del Riesgo:** Activo y mitigado.
@@ -144,15 +144,17 @@ Para ordenar los riesgos por su nivel de exposición, calculamos el producto de 
 
 Los riesgos ordenados por su nivel de exposición, de mayor a menor, son:
 
-1. **Incumplimiento de los Requisitos y Vulnerabilidades de Seguridad**
-     * **Exposición:** Alta (Impacto Alto, Probabilidad Media).
-2. **Retrasos en el Cronograma**
+1. **Retrasos en el Cronograma**
      * **Exposición:** Alta (Impacto Medio, Probabilidad Alta).
-3. **Falta de Compromiso del Equipo**
+2. **Incumplimiento de los Requisitos**
+     * **Exposición:** Media (Impacto Alto, Probabilidad Media).
+3. **Vulnerabilidades de Seguridad en el Software**
+     * **Exposición:** Media (Impacto Bajo, Probabilidad Media).
+4. Falta de Compromiso del Equipo
      * **Exposición:** Baja (Impacto Medio, Probabilidad Baja).
 
-
-Dado que *"Incumplimiento de los Requisitos"*, *"Vulnerabilidades de Seguridad"* y *"Retrasos en el Cronograma"* tienen la misma exposición alta, estos deben ser las principales prioridades de mitigación. Sin embargo, la naturaleza de los riesgos difiere: mientras que los dos primeros tienen un alto impacto directo en la calidad y seguridad del producto final, el tercero afecta principalmente el tiempo de entrega del proyecto. La "Falta de Compromiso del Equipo" tiene la menor exposición y, aunque es importante abordarla para mantener la moral y eficiencia del equipo, no representa un riesgo tan inmediato como los otros.
+Dado el contexto actualizado, el *"Incumplimiento de los Requisitos"* sigue siendo una prioridad principal debido a su impacto en la calidad del producto. También debemos abordar los *"Retrasos en el Cronograma"* debido a su alto impacto en la entrega del proyecto. Aunque las *"Vulnerabilidades de Seguridad en el Software"* se han mitigado, deben tratarse proactivamente para mantener la seguridad de los datos del usuario. La 
+*"Falta de Compromiso del Equipo"*, con una exposición baja, debe abordarse continuamente pero puede manejarse junto con los otros riesgos prioritarios.
 
 ***
 [HITOS](HITOS)
