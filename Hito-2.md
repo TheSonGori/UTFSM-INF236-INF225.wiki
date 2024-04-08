@@ -9,3 +9,5 @@
 # Modelo de dominio
 
 # Proceso descrito por el cliente
+
+# Explicación del porque cambiamos el framework
