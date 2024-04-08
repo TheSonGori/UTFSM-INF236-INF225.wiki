@@ -16,6 +16,3 @@
 # Modelo de dominio
 
 # Proceso descrito por el cliente
-# Modelo de dominio
-
-# Proceso descrito por el cliente
