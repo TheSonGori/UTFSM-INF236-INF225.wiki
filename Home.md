@@ -1,1 +1,2 @@
-Welcome to the UTFSM-INF236-INF225 wiki!
+* [Hito 1](Hito-1)
+* [Hito 2](Hito-2)
