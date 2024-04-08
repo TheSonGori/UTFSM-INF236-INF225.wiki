@@ -1,5 +1,5 @@
-# Objetivos y criterios de éxito del proyecto.
-## ➼ Desde la perspectiva del negocio.
+# Objetivos y criterios de éxito del proyecto
+## ➼ Desde la perspectiva del negocio
 
 # Actores relevantes
 ## ➼ Quienes interactúan con el sistema
