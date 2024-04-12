@@ -26,9 +26,10 @@ Son los especialistas en la interpretación de imágenes medicas obtenidas a tra
 Desempeña un papel crucial en el apoyo directo al personal de imagenología y en la atención a los pacientes durante los procedimientos. Sus responsabilidades son la preparación de los pacientes para los exámenes, la asistencia al personal técnico y médico durante la realización de los procedimientos, el bienestar de los pacientes. Además, el TENS puede apoyar en el proceso de obtención de horas por parte de los pacientes, generar una estadística diaria de los pacientes atendidos y el origen de la solicitud de los exámenes
 
 # Diagrama de contexto
-
+[![Diagrama-de-Contexto.jpg](https://i.postimg.cc/XYh7YLTh/Diagrama-de-Contexto.jpg)](https://postimg.cc/87RVyRkB)
 
 # Modelo de dominio
+
 
 # Proceso descrito por el cliente
 
