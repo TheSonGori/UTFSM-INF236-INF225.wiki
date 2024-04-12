@@ -29,8 +29,10 @@ Desempeña un papel crucial en el apoyo directo al personal de imagenología y e
 [![Diagrama-de-Contexto.jpg](https://i.postimg.cc/XYh7YLTh/Diagrama-de-Contexto.jpg)](https://postimg.cc/87RVyRkB)
 
 # Modelo de dominio
-
+[![Modelo-de-Dominio.png](https://i.postimg.cc/dV6wxyPW/Modelo-de-Dominio.png)](https://postimg.cc/4YYDKn3t)
 
 # Proceso descrito por el cliente
+
+# HU de mayor prioridad (Nuevas HU)
 
 # Explicación del porque cambiamos el framework
