@@ -50,5 +50,5 @@ Hay varios aspectos claves para cumplir este proceso:
   - Creación de cuentas de acceso para cada persona, con registro de acciones.
 
 # HU de mayor prioridad (Nuevas HU)
-
+[![Prueba.gif](https://i.postimg.cc/qBmxMH8j/Prueba.gif)](https://postimg.cc/nMDD05SD)
 # Explicación del porque cambiamos el framework
