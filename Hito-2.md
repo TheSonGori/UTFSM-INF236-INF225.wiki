@@ -37,8 +37,8 @@ Hay varios aspectos claves para cumplir este proceso:
 - **Mejora en la obtención de horas:** Facilitar la reserva de citas para pacientes y la gestión de horarios del personal.
 - **Servicios de imagenología:** Tener en cuenta que el horario de los exámenes no es el mismo y funcionan de manera independiente, por ejemplo rayos X es mucho mas rápido que resonancia magnética.
 - **Horarios de atención:** El servicio de imagenología funciona con un horario de lunes a jueves desde las 8:00 am hasta las 5:00 pm, viernes de 8:00 am hasta las 4:00 pm. Aunque el horario de entrada es a las 8:00 am, la toma de exámenes comienza a las 8:30 am. El horario de colación para todos los profesionales es a las 13:00 pm hasta las 14:00 pm, retomando la toma de exámenes a las 14:15 pm.
-- **Funciones de los profesionales:**
-- **Requisitos importantes:** Los roles incluyen jefe de unidad, secretaria, tecnólogos médicos, médicos radiólogos y TENS, cada uno con responsabilidades específicas.
+- **Funciones de los profesionales:** Los roles incluyen jefe de unidad, secretaria, tecnólogos médicos, médicos radiólogos y TENS, cada uno con responsabilidades específicas.
+- **Requisitos importantes:** 
   - Gestión adecuada de las citas y cancelaciones por parte de la secretaria y TENS.
   - Agendas separadas para cada equipo de imagenología.
   - Estadísticas diarias, semanales y mensuales sobre la cantidad de atenciones.
