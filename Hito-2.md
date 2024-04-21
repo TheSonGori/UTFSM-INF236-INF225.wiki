@@ -32,6 +32,22 @@ Desempeña un papel crucial en el apoyo directo al personal de imagenología y e
 [![Modelo-de-Dominio.png](https://i.postimg.cc/dV6wxyPW/Modelo-de-Dominio.png)](https://postimg.cc/4YYDKn3t)
 
 # Proceso descrito por el cliente
+El proceso descrito por el cliente corresponde a la modernización de los servicios en un centro de atención de salud metropolitano, en el sector de imagenología. El objetivo es mejorar la eficiencia de los procesos y la experiencia de los pacientes (también de los trabajadores) mediante una mejor gestión. 
+Hay varios aspectos claves para cumplir este proceso:
+- **Mejora en la obtención de horas:** Facilitar la reserva de citas para pacientes y la gestión de horarios del personal.
+- **Servicios de imagenología:** Tener en cuenta que el horario de los exámenes no es el mismo y funcionan de manera independiente, por ejemplo rayos X es mucho mas rápido que resonancia magnética.
+- **Horarios de atención:** El servicio de imagenología funciona con un horario de lunes a jueves desde las 8:00 am hasta las 5:00 pm, viernes de 8:00 am hasta las 4:00 pm. Aunque el horario de entrada es a las 8:00 am, la toma de exámenes comienza a las 8:30 am. El horario de colación para todos los profesionales es a las 13:00 pm hasta las 14:00 pm, retomando la toma de exámenes a las 14:15 pm.
+- **Funciones de los profesionales:**
+- **Requisitos importantes:** Los roles incluyen jefe de unidad, secretaria, tecnólogos médicos, médicos radiólogos y TENS, cada uno con responsabilidades específicas.
+  - Gestión adecuada de las citas y cancelaciones por parte de la secretaria y TENS.
+  - Agendas separadas para cada equipo de imagenología.
+  - Estadísticas diarias, semanales y mensuales sobre la cantidad de atenciones.
+  - Posibilidad de gestionar citas, cambios, anulaciones y sobrecupos.
+  - Pacientes pueden reservar citas a través de una plataforma en línea.
+  - Registro y protección de datos personales de los pacientes.
+  - Disponibilidad de personal y capacidad para programar vacaciones, licencias y permisos.
+  - Envío de recordatorios de citas por SMS o correo electrónico.
+  - Creación de cuentas de acceso para cada persona, con registro de acciones.
 
 # HU de mayor prioridad (Nuevas HU)
 
