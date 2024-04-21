@@ -50,5 +50,9 @@ Hay varios aspectos claves para cumplir este proceso:
   - Creación de cuentas de acceso para cada persona, con registro de acciones.
 
 # HU de mayor prioridad (Nuevas HU)
+Para nosotros, la HU con mayor prioridad es la HU 02 Notificaciones y Recordatorios de Citas, ya que complementa de manera significativa una HU anterior que ya habíamos implementado en el programa: la HU 03 Programación Eficiente para el Personal de Salud. Gracias a la integración de esta HU ahora, cada que ser reserve una hora, le llegara un correo al paciente informándole de su cita.
+
 [![Prueba.gif](https://i.postimg.cc/qBmxMH8j/Prueba.gif)](https://postimg.cc/nMDD05SD)
+
 # Explicación del porque cambiamos el framework
+Para cumplir con los requisitos solicitados, era necesario utilizar una base de datos relacional, por lo que MongoDB no resultaba una opción sostenible. Además, preferimos trabajar con SQLite y Django para crear el servidor de backend, ya que tenemos más experiencia con estas tecnologías.
