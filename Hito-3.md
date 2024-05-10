@@ -1,5 +1,10 @@
 # Nueva HU
 ## HU 06 Inicio de Sesión
+### Caso Medico (Puede ver las 3 HU implementadas)
+[![Medico.gif](https://i.postimg.cc/wv52M5F4/Medico.gif)](https://postimg.cc/tZTWmxKF)
+
+### Caso paciente (Puede ver las 2 HU implementadas)
+[![Paciente.gif](https://i.postimg.cc/5thK62Jy/Paciente.gif)](https://postimg.cc/kVyvH9BP)
 
 # Pruebas Unitarias
 **[Acceso directo a la carpeta TEST](https://github.com/TheSonGori/UTFSM-INF236-INF225/tree/unittest/test)**
