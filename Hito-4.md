@@ -1,4 +1,5 @@
 # Evaluación de Arquitectura
+## Video H4: https://youtu.be/hRMmGDoE9KY
 ## Identificar y Explicación de 3 concerns
 ### Gestión de Horarios y Agendamiento de Citas
 - **Concern:** Algunos trabajadores como lo son la secretaria y los TENS necesitan agendar horas de manera correcta, gestionar cambios, anular citas, y generar sobrecupos si es necesario. En el caso de los pacientes solo necesitan agendar horas de manera correcta.
