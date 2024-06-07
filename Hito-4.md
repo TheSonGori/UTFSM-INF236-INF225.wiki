@@ -45,3 +45,4 @@ Implementar soluciones de alta disponibilidad, como servidores redundantes y bal
 - **Riesgo:** Si no se gestiona adecuadamente, el aumento de costos podría hacer que el proyecto sea financieramente inviable.
 
 # Iteración de HU's
+En las pruebas realizadas con unittest presentamos un error, ya que, una vista permitia un metodo incorrecto, esto se solucionó y ahora solo permite consultas del tipo GET 
