@@ -41,7 +41,7 @@ Severity Levels:
 Aca se puede ver un estracto de los errores.
 
 ***
-Después de los cambios
+# Después de los cambios
 ***
 ![image](https://github.com/TheSonGori/UTFSM-INF236-INF225/assets/93296455/13b7c99a-f692-4ca6-8aba-1c0a860ae305)
 
