@@ -52,3 +52,14 @@ Aca se puede ver que los errores fueron corregidos tanto para la seccion de segu
 ***
 
 **[Acceso directo a la carpeta LOADTEST](https://github.com/TheSonGori/UTFSM-INF236-INF225/tree/main/loadtests)**
+
+![image](https://github.com/TheSonGori/UTFSM-INF236-INF225/assets/93296455/10ec3e71-138d-4a0a-8d0f-6721e99f85cf)
+
+Al realizar pruebas de carga en los tres endpoints, se han observado errores que podrían deberse a la alta cantidad de solicitudes simultáneas. Es posible que el sistema no esté diseñado para manejar un volumen tan grande de usuarios en tan poco tiempo.
+
+* Endpoint 1: 200 usuarios en 5 segundos
+* Endpoint 2: 100 usuarios en 5 segundos
+* Endpoint 3: 50 usuarios en 10 segundos
+
+La alta tasa de solicitudes puede causar que el sistema alcance su capacidad máxima, provocando errores en la respuesta. Para mitigar este problema, sería recomendable considerar opciones como la optimización del manejo de conexiones, el escalado horizontal del servidor, la implementación de colas de mensajes para gestionar las solicitudes entrantes o la mejora de la infraestructura subyacente. Estas medidas pueden ayudar a distribuir mejor la carga y a asegurar que el sistema pueda atender de manera eficiente a un mayor número de usuarios simultáneos.
+
