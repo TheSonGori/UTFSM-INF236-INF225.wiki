@@ -47,4 +47,8 @@ Aca se puede ver un estracto de los errores.
 
 Aca se puede ver que los errores fueron corregidos tanto para la seccion de seguirada y fiabilidad
 
+***
+Pruebas de Carga
+***
 
+acceso directo a carpeta loadtests
