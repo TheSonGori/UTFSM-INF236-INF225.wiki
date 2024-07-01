@@ -48,7 +48,7 @@ Aca se puede ver un estracto de los errores.
 Aca se puede ver que los errores fueron corregidos tanto para la seccion de seguirada y fiabilidad
 
 ***
-Pruebas de Carga
+# Pruebas de Carga
 ***
 
-acceso directo a carpeta loadtests
+**[Acceso directo a la carpeta LOADTEST](https://github.com/TheSonGori/UTFSM-INF236-INF225/tree/main/loadtest)**
