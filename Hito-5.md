@@ -51,4 +51,4 @@ Aca se puede ver que los errores fueron corregidos tanto para la seccion de segu
 # Pruebas de Carga
 ***
 
-**[Acceso directo a la carpeta LOADTEST](https://github.com/TheSonGori/UTFSM-INF236-INF225/tree/main/loadtest)**
+**[Acceso directo a la carpeta LOADTEST](https://github.com/TheSonGori/UTFSM-INF236-INF225/tree/main/loadtests)**
